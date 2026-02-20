@@ -1,0 +1,4 @@
+# Supabase config - run from project root: npx supabase ...
+# spotify-proxy must not require JWT so the app can call it with anon key
+[functions.spotify-proxy]
+verify_jwt = false

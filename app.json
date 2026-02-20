@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "MusicInvestor",
+    "slug": "MusicInvestor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "musicinvestor",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a0a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.musicinvestor.app"
+    },
+    "android": {
+      "package": "com.musicinvestor.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a0a"
+      }
+    },
+    "plugins": ["expo-router"]
+  }
+}
