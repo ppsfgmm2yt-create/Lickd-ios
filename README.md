@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MusicInvestor
 
 Music prediction game built with Expo and React Native.
@@ -24,3 +25,6 @@ Music prediction game built with Expo and React Native.
 - **Search** — Spotify search for albums/tracks to track
 - **Portfolio** — View holdings
 - **Profile** — Stats and level
+=======
+# Lickd-ios
+>>>>>>> e05a2669c8d27c370f6baca430bff9651bc084bc
